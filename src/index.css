@@ -1,0 +1,61 @@
+@font-face {
+  font-family: arial-rounded;
+  src: url("/fonts/arialroundedmtbold.woff");
+}
+@font-face {
+  font-family: Aptos;
+  src: url("/fonts/Aptos.woff");
+}
+@font-face {
+  font-family: Aptos-Narrow;
+  src: url("/fonts/Aptos-Narrow.woff");
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  * {
+    scroll-behavior: smooth;
+  }
+}
+
+* {
+  font-family: a-for-a, Arial, Helvetica, sans-serif;
+  transition: all 300ms;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: arial-rounded, Arial, Helvetica, sans-serif;
+}
+p,
+span {
+  font-family: Aptos, arial-rounded, Arial;
+}
+
+:root {
+  color-scheme: light dark;
+  --bg-dark-color: #1a0f00;
+  --bg-light-color: #fdf0d5ff;
+  --text-dark-color: #fdf0d5ff;
+  --text-light-color: #1a0f00;
+  --primary-color: #c1121fff;
+  --primary-dark-color: #780000ff;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: var(--text-dark-color);
+  background-color: var(--bg-dark-color);
+}
+
+@media (prefers-color-scheme: light) {
+  body {
+    color: var(--text-light-color);
+    background-color: var(--bg-light-color);
+  }
+}

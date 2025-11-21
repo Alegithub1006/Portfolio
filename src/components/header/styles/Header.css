@@ -1,0 +1,6 @@
+.container-header {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  background-color: var(--bg-dark-color);
+}
