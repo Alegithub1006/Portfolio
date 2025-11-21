@@ -1,5 +1,5 @@
 import { Link } from "./Link";
-import "../styles/NavBarList.css";
+import "../styles/navBarList.css";
 import {
   BadgeInfo,
   Brain,
