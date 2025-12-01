@@ -8,7 +8,7 @@ export const ProfileHeader = () => {
     <div id="home" className="profile-container">
       <ImageProfile />
       <ProfileInfo />
-      <SpanCategory label={"Junior"} />
+      {/* <SpanCategory label={"Junior"} /> */}
     </div>
   );
 };
