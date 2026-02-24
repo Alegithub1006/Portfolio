@@ -1,0 +1,66 @@
+.skills {
+  margin-bottom: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+
+.skill-container {
+  width: 80%;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+}
+
+.skill-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 150px;
+  height: 150px;
+  border-radius: 8px;
+  background-color: var(--surface-dark);
+}
+.skill-box:hover {
+  border: 1px solid var(--primary-green);
+  box-shadow: var(--glow-primary);
+}
+
+.skill-box img {
+  margin: auto;
+  width: 60%;
+  object-fit: cover;
+}
+
+.line {
+  width: 80px;
+  height: 4px;
+  background-color: var(--primary-green);
+  border-radius: 20px;
+}
+
+.skill-header {
+  margin: 20px 0;
+  margin-top: 40px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+h2 span {
+  color: var(--primary-green);
+  text-shadow: var(--glow-primary);
+}
