@@ -1,0 +1,135 @@
+.form-container {
+  margin-top: 20px;
+  background-color: var(--bg-dark);
+}
+.form-header {
+  margin-top: 40px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+h2 span {
+  color: var(--primary-green);
+  text-shadow: var(--glow-primary);
+}
+
+.form {
+  box-sizing: border-box;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  width: 100%;
+  max-width: 90%;
+  padding: 25px;
+  background-color: var(--surface-dark);
+  border: 1px solid var(--surface-highlight);
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.form label {
+  font-weight: bold;
+  margin: 0;
+  padding: 6px 0;
+  color: var(--text-foregrown);
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+}
+
+.section-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.form label input::placeholder,
+.form label textarea::placeholder {
+  color: #444;
+}
+
+.form label input,
+.form label textarea {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  margin-top: 4px;
+  display: inline;
+  width: 100%;
+  background-color: var(--bg-dark);
+  color: var(--bg-light);
+  border: 1px solid var(--text-foregrown);
+  border-radius: 6px;
+  padding: 8px 12px;
+  outline: none;
+}
+.form label input:hover,
+.form label textarea:hover {
+  border-color: var(--primary-green);
+  box-shadow: var(--glow-primary);
+}
+
+.form label input:focus,
+.form label textarea:focus {
+  border-color: var(--primary-green);
+  box-shadow: var(--glow-primary);
+}
+.form label input:active,
+.form label textarea:active {
+  border-color: var(--primary-green);
+  box-shadow: var(--glow-primary);
+}
+
+textarea {
+  width: 100%;
+  height: 150px;
+  resize: none;
+}
+
+.form-button {
+  font-weight: 700;
+  margin: 0;
+  padding: 0;
+  padding: 8px 12px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  border: 2px solid var(--primary-green);
+  border-radius: 8px;
+  background-color: var(--primary-green);
+  color: var(--bg-dark);
+  box-shadow: var(--glow-primary);
+}
+
+.form-button:hover {
+  background-color: var(--bg-light);
+  border-color: var(--bg-light);
+  scale: 1.03;
+}
+
+@media screen and (width >= 780px) {
+  .form {
+    max-width: 800px;
+  }
+
+  .section-form {
+    flex-direction: row;
+  }
+}

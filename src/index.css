@@ -1,14 +1,26 @@
 @font-face {
-  font-family: arial-rounded;
-  src: url("/fonts/arialroundedmtbold.woff");
+  font-family: Space-Grotesk;
+  src: url("/public/fonts/SpaceGrotesk-Regular.ttf");
 }
 @font-face {
-  font-family: Aptos;
-  src: url("/fonts/Aptos.woff");
+  font-family: Space-Grotesk;
+  src: url("/public/fonts/SpaceGrotesk-Bold.ttf");
+  font-weight: bold;
 }
 @font-face {
-  font-family: Aptos-Narrow;
-  src: url("/fonts/Aptos-Narrow.woff");
+  font-family: Space-Grotesk;
+  src: url("/public/fonts/SpaceGrotesk-SemiBold.ttf");
+  font-weight: bolder;
+}
+@font-face {
+  font-family: Space-Grotesk;
+  src: url("/public/fonts/SpaceGrotesk-Medium.ttf");
+  font-weight: 700;
+}
+@font-face {
+  font-family: Space-Grotesk;
+  src: url("/public/fonts/SpaceGrotesk-Light.ttf");
+  font-weight: 400;
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -18,44 +30,26 @@
 }
 
 * {
-  font-family: a-for-a, Arial, Helvetica, sans-serif;
+  font-family: var(--font-display), Space-Grotesk, Arial, Helvetica, sans-serif;
   transition: all 300ms;
 }
 
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-  font-family: arial-rounded, Arial, Helvetica, sans-serif;
-}
-p,
-span {
-  font-family: Aptos, arial-rounded, Arial;
-}
-
 :root {
-  color-scheme: light dark;
-  --bg-dark-color: #1a0f00;
-  --bg-light-color: #fdf0d5ff;
-  --text-dark-color: #fdf0d5ff;
-  --text-light-color: #1a0f00;
-  --primary-color: #c1121fff;
-  --primary-dark-color: #780000ff;
+  --primary-green: #00ff88;
+  --bg-dark: #0a0a0a;
+  --text-foregrown: #9a9f9a;
+  --surface-dark: #121212;
+  --surface-highlight: #1a1a1a;
+  --bg-light: #f0f8ff;
+  --font-display: Space-Grotesk, sans-serif;
+
+  --glow-primary: 0 0 10px rgba(0, 255, 136, 0.5);
+  --transition-base: all 0.3s ease-in-out;
 }
 
 body {
   margin: 0;
   padding: 0;
-  box-sizing: border-box;
-  color: var(--text-dark-color);
-  background-color: var(--bg-dark-color);
-}
-
-@media (prefers-color-scheme: light) {
-  body {
-    color: var(--text-light-color);
-    background-color: var(--bg-light-color);
-  }
+  color: #fff;
+  background-color: var(--bg-dark);
 }

@@ -1,0 +1,12 @@
+{
+  "projects": [
+    {
+      "title": "flashcard",
+      "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Maxime molestias dolore ipsa eum iusto quisquam repudiandae recusandae, iure, adipisci voluptas illo mollitia at rem minus explicabo corporis veritatis eaque sed.",
+      "imageUrl": "/react_dark.svg",
+      "stack": ["react", "vite", "javaScript"],
+      "demoUrl": "https://youtube.com",
+      "codeUrl": "https://youtube.com"
+    }
+  ]
+}

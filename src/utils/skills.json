@@ -1,0 +1,52 @@
+{
+  "skills": [
+    {
+      "src": "/css.svg",
+      "alt": "css"
+    },
+    {
+      "src": "/git.svg",
+      "alt": "css"
+    },
+    {
+      "src": "/html5.svg",
+      "alt": "css"
+    },
+    {
+      "src": "/javascript.svg",
+      "alt": "css"
+    },
+    {
+      "src": "/nextjs_icon_dark.svg",
+      "alt": "css"
+    },
+    {
+      "src": "/playwright.svg",
+      "alt": "css"
+    },
+    {
+      "src": "/postman.svg",
+      "alt": "css"
+    },
+    {
+      "src": "/react_dark.svg",
+      "alt": "css"
+    },
+    {
+      "src": "/tailwindcss.svg",
+      "alt": "css"
+    },
+    {
+      "src": "/typescript.svg",
+      "alt": "css"
+    },
+    {
+      "src": "/vite.svg",
+      "alt": "css"
+    },
+    {
+      "src": "/vitest.svg",
+      "alt": "css"
+    }
+  ]
+}
